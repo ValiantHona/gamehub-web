@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Jednoduché rady pro lepší a bezpečnější hraní počítačových her.">
+    <meta name="author" content="GAMEHUB">
+    <title>Tipy a návody - GAMEHUB</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header>
+        <p class="logo">GAMEHUB</p>
+        <p>Svět počítačových her</p>
+        <nav aria-label="Hlavní navigace">
+            <a href="index.html">Domů</a>
+            <a href="novinky.html">Novinky</a>
+            <a href="recenze.html">Recenze</a>
+            <a href="platformy.html">Platformy</a>
+            <a href="navody.html" aria-current="page"><strong>Tipy a návody</strong></a>
+        </nav>
+        <p><button type="button" onclick="zmenitVzhled()">Přepnout světlý / tmavý vzhled</button></p>
+    </header>
+
+    <main>
+
+        <section>
+            <h1 class="page-title">Tipy pro hráče</h1>
+            <p>Několik jednoduchých rad, které mohou zlepšit hraní a bezpečnost.</p>
+        </section>
+        <section>
+            <h2>Jak zlepšit výkon hry?</h2>
+            <ol>
+                <li>Aktualizuj ovladače grafické karty.</li>
+                <li>Zavři programy, které nepotřebuješ.</li>
+                <li>Sniž grafické detaily, pokud se hra seká.</li>
+                <li>Zkontroluj volné místo na disku.</li>
+            </ol>
+        </section>
+        <section>
+            <h2>Jak chránit herní účet?</h2>
+            <ul>
+                <li>Používej silné heslo.</li>
+                <li>Nezapomeň zapnout dvoufázové ověření.</li>
+                <li>Neklikej na podezřelé odkazy.</li>
+                <li>Nikomu neposílej své přihlašovací údaje.</li>
+            </ul>
+        </section>
+        <section>
+            <h2>Mini kvíz</h2>
+            <p>Co znamená zkratka FPS v souvislosti s plynulostí obrazu?</p>
+            <form onsubmit="zkontrolovatOdpoved(); return false;">
+                <p><input type="radio" name="odpoved" value="spatne"> First Person Shooter</p>
+                <p><input type="radio" name="odpoved" value="spravne"> Frames Per Second</p>
+                <p><input type="radio" name="odpoved" value="spatne"> Fast Player System</p>
+                <button type="submit">Zkontrolovat odpověď</button>
+            </form>
+            <p id="vysledek" aria-live="polite">Výsledek se zobrazí zde.</p>
+            <noscript><p>Bez JavaScriptu nelze kvíz vyhodnotit. Správná odpověď je Frames Per Second.</p></noscript>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>GAMEHUB - studentský projekt</p>
+    </footer>
+</body>
+</html>

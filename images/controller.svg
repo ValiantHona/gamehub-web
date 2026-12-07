@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+<rect width="640" height="360" rx="18" fill="#252525"/>
+<path d="M180 120Q145 120 130 170L105 245Q95 280 130 290Q155 298 180 265L215 225H425L460 265Q485 298 510 290Q545 280 535 245L510 170Q495 120 460 120Z" fill="#9b7bff" stroke="#ddd" stroke-width="8"/>
+<path d="M205 170h65m-32-32v65" stroke="#171717" stroke-width="14" stroke-linecap="round"/>
+<circle cx="430" cy="160" r="13" fill="#171717"/><circle cx="465" cy="190" r="13" fill="#55d6be"/>
+<circle cx="395" cy="190" r="13" fill="#55d6be"/>
+</svg>

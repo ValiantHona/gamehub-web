@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Články o novinkách a trendech ve světě počítačových her.">
+    <meta name="author" content="GAMEHUB">
+    <title>Herní novinky - GAMEHUB</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header>
+        <p class="logo">GAMEHUB</p>
+        <p>Svět počítačových her</p>
+        <nav aria-label="Hlavní navigace">
+            <a href="index.html">Domů</a>
+            <a href="novinky.html" aria-current="page"><strong>Novinky</strong></a>
+            <a href="recenze.html">Recenze</a>
+            <a href="platformy.html">Platformy</a>
+            <a href="navody.html">Tipy a návody</a>
+        </nav>
+        <p><button type="button" onclick="zmenitVzhled()">Přepnout světlý / tmavý vzhled</button></p>
+    </header>
+
+    <main>
+
+        <section>
+            <h1 class="page-title">Herní novinky</h1>
+            <p>V této části najdeš několik témat, která jsou důležitá ve světě počítačových her.</p>
+            <label for="hledani">Vyhledávání na stránce:</label>
+            <input type="text" id="hledani" placeholder="Zadej hledaný výraz">
+            <button type="button" onclick="hledatText()">Hledat</button>
+        </section>
+        <section class="hledatelny">
+            <h2>Herní aktualizace</h2>
+            <p>Vývojáři pravidelně vydávají aktualizace, které opravují chyby, upravují herní vyvážení nebo přidávají nový obsah.</p>
+        </section>
+        <section class="hledatelny">
+            <h2>Multiplayer hry</h2>
+            <p>Multiplayer umožňuje hrát společně s dalšími lidmi přes internet. Mezi známé příklady patří League of Legends nebo Counter-Strike 2.</p>
+        </section>
+        <section class="hledatelny">
+            <h2>Herní technologie</h2>
+            <p>Moderní hry využívají výkonné grafické karty, realistickou grafiku a pokročilé herní enginy.</p>
+        </section>
+        <section class="hledatelny">
+            <h2>Elektronický sport</h2>
+            <p>Esport je soutěžní hraní počítačových her. Profesionální hráči se účastní turnajů a reprezentují své týmy.</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>GAMEHUB - studentský projekt</p>
+    </footer>
+</body>
+</html>
